@@ -1,0 +1,7 @@
+{
+  "name": "LinguaFlow AI",
+  "description": "An immersive language learning platform offering real-time conversational practice with an AI partner and adaptive exercises for all proficiency levels.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
